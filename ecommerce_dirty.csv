@@ -1,0 +1,5 @@
+sku,name,brand,category,price_usd,stock,description_en,title_ar
+TSH-01,"Cotton T-Shirt Black",ACME,Clothing,"19.99",40,"100% cotton tee",""
+tsh01,"Black Cotton TShirt",ACME,Apparel,19.99,40,"",""
+MUG-09,"Ceramic Mug 350ml",ACME,Home,"",0,"Dishwasher safe","كوب سيراميك"
+LAM-22,"LED Desk Lamp",Nova,Lighting,"45.00",12,"USB-C, 3 brightness modes",""
